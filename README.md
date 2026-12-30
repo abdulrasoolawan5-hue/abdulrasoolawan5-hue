@@ -19,8 +19,8 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about we
 - JavaScript
 - Python
 - SQL
--C+=
--Java
+- C++
+- Java
 
 **Tools & Technologies**
 - Node.js
